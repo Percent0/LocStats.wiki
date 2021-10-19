@@ -1,6 +1,10 @@
 ## How to get authorized to use restricted endpoints
 
 Best way to test endpoint is to use [Postman](https://www.postman.com/) and following swagger doc that provides example data.  
+  
+Before You can test backend API it is needed to create database.  
+You can do so by executing following command in LocStatsBackendApi directory:  
+`dotnet ef database update`
 
 ### Steps
 1. Either:
