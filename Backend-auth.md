@@ -1,0 +1,12 @@
+## How to get authorized to use restricted endpoints
+
+Best way to test endpoint is to use [Postman](https://www.postman.com/) and following swagger doc that provides example data.  
+
+### Steps
+1. Either:
+    - Register new user by sending data in body to `/api/Auth/Register` endpoint  
+    or
+    - Login existing user by sending data in body to `/api/Auth/Login` endpoint  
+2. From step 1 You will either get token or a list of errors.  
+   Now You can send this token with request to restricted endpoint to have access to it.  
+   In order to do so You add `Authorization` key to header with value containing: `Bearer <Your Token Here>`
