@@ -14,3 +14,6 @@ You can do so by executing following command in LocStatsBackendApi directory:
 2. From step 1 You will either get token or a list of errors.  
    Now You can send this token with request to restricted endpoint to have access to it.  
    In order to do so You add `Authorization` key to header with value containing: `Bearer <Your Token Here>`
+
+Token claims can be viewed here: https://jwt.io/  
+And can be verified with secret `DevelopmentKeyChangeInProduction` (only in development, cloud has its own)
