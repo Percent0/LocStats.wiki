@@ -19,3 +19,9 @@ You can do so by executing following command in LocStatsBackendApi directory:
 
 Token claims can be viewed here: https://jwt.io/  
 And can be verified with secret `DevelopmentKeyChangeInProduction` (only in development, cloud has its own)
+
+### Refresh token
+
+Along with token backend also sends refresh token, which is used to generate new token after expiration of previous one.  
+To refresh expired token send token and refresh token to `/api/Auth/RefreshToken` endpoint.  
+To know whether token has expired, check its "exp" value in claim.
